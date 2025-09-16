@@ -1,0 +1,113 @@
+.product-detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.product-image {
+  flex: 1 1 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 500px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: white;
+  padding: 1rem;
+}
+
+.product-info {
+  flex: 1 1 400px;
+}
+
+.product-info h1 {
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: gold;
+  margin-bottom: 1rem;
+}
+
+.rating .count {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #7c5cff;
+  margin-bottom: 1rem;
+}
+
+.description {
+  margin-bottom: 2rem;
+  color: rgba(15, 18, 33, 0.7);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-add,
+.btn-buy {
+  flex: 1;
+  padding: 0.8rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-add {
+  background: #7c5cff;
+  color: white;
+}
+
+.btn-buy {
+  background: #ff4d6d;
+  color: white;
+}
+
+.btn-add:hover,
+.btn-buy:hover {
+  filter: brightness(1.05);
+}
+
+.error {
+  text-align: center;
+  color: red;
+}
+
+.loading {
+  text-align: center;
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .product-detail {
+    flex-direction: column;
+    padding: 1rem;
+  }
+}
